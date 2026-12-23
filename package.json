@@ -1,8 +1,0 @@
-{
-  "name": "marcusk00",
-  "version": "1.0.0",
-  "private": true,
-  "devDependencies": {
-    "@types/node": "^25.6.0"
-  }
-}
