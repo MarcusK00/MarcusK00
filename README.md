@@ -12,14 +12,6 @@
   <img src="./assets/header-light.svg" alt="Marcus Kristensen — Software Developer" width="100%" />
 </picture>
 
-### Stack
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-  <img src="./assets/stack-light.svg" alt="Tech stack — Languages: C#, TypeScript, JavaScript, SQL; Backend &amp; AI: .NET, Umbraco, MCP, Node.js, NestJS, GraphQL; App, Data &amp; CI: React Native, Expo, PostgreSQL, Supabase, GitHub Actions" width="100%" />
-</picture>
-
 ### Activity
 
 <p align="center">
